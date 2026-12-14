@@ -1,7 +1,7 @@
 {
   "apple-developer-news": {
-    "last_changed": "2026-10-26",
-    "sha256": "f11a7aa4789af0190cdfb7e72f78c69ee25daef75ee91825b86bdf1a5bb9595f",
+    "last_changed": "2026-12-14",
+    "sha256": "1f99d2a08b6632dcfc2a8bc9b857d26036d97a9f94d4dd1398000eed3f5d0e48",
     "url": "https://developer.apple.com/news/rss/news.rss"
   },
   "apple-review-guidelines": {
@@ -10,13 +10,13 @@
     "url": "https://developer.apple.com/app-store/review/guidelines/"
   },
   "apple-upcoming-requirements": {
-    "last_changed": "2026-10-26",
-    "sha256": "4f68e8e8c2da07e5876766aa3c9b399f3406db045bf2106efa60f458ccd249ac",
+    "last_changed": "2026-12-14",
+    "sha256": "73778e777e59c31a819758c726948b9bbe51c912c9393e8dc96aa6de133fdcf3",
     "url": "https://developer.apple.com/news/upcoming-requirements/"
   },
   "google-16kb-page-size": {
-    "last_changed": "2026-10-26",
-    "sha256": "9787fb2a2d2236dded1c46f0b321781ff7b6fc2ca58fdab77bd316cf10c92adf",
+    "last_changed": "2026-12-14",
+    "sha256": "321c928ea3ef5234255f88f9eb79e3e260b4dbbadd269e1fcc8acf15276a73fb",
     "url": "https://developer.android.com/guide/practices/page-sizes?hl=en"
   },
   "google-billing-deprecation": {
@@ -24,10 +24,25 @@
     "sha256": "723e03d6faee721d395c23479f4f2b37b76db05f6dda0c3a3fba098e0f1437ae",
     "url": "https://developer.android.com/google/play/billing/deprecation-faq?hl=en"
   },
+  "google-developer-program-policy": {
+    "last_changed": "2026-12-14",
+    "sha256": "056dd2a919503c972bc2b384c7c4fc8c26adecb68403b884d98fe2299a22ff93",
+    "url": "https://play.google/developer-content-policy/"
+  },
   "google-play-deadlines-timeline": {
-    "last_changed": "2026-10-26",
-    "sha256": "31285aec0b6904f82106ae04da3c23a6ced73bcf8a0dcaea23be6506d5428f2e",
+    "last_changed": "2026-12-14",
+    "sha256": "dfb1f62d8d55fae21ce04cf64cb44efabfc470a6e331363c5010fcfc5f27310b",
     "url": "https://developer.android.com/distribute/play-policies?hl=en"
+  },
+  "google-policy-announcements": {
+    "last_changed": "2026-12-14",
+    "sha256": "5225a3c7478f875b321f560f071e849832bc5222bb06fb8c6ce1f9b609679388",
+    "url": "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
+  },
+  "google-policy-deadlines-table": {
+    "last_changed": "2026-12-14",
+    "sha256": "64016589c41a8824918d7898f6ff3d069a4214b29ba17a08090949ee2e6f3dc1",
+    "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
   },
   "google-target-sdk": {
     "last_changed": "2026-10-26",

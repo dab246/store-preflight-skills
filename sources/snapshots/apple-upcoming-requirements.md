@@ -1,3 +1,4 @@
+Upcoming Requirements
 iOS and iPadOS minimum system requirements
 Since September 9, 2026
 iOS and iPadOS apps uploaded to App Store Connect must target iOS 13 or later.
@@ -125,3 +126,120 @@ Since November 9, 2022
 The XML feed will no longer support in-app purchases, subscriptions, metadata, or app pricing as of November 9, 2022. You can manage this content via the App Store Connect REST API, which makes it easy to customize and automate your workflows.
 The XML feed will continue to support existing Game Center management functionality.
 Learn more about the API
+Account deletion within apps
+Since June 30, 2022
+App Store
+Review Guideline 5.1.1 provides people with greater control over their personal data by stating that all apps that allow for account creation must also allow users to initiate deletion of their account from within the app. Due to the complexity of implementing this requirement we’ve extended the deadline to
+June 30, 2022.
+Learn more
+Online group event
+in-app purchases
+Since June 30, 2022
+App Store
+Review Guideline 3.11 requires apps offering paid online group services to do so via
+in-app purchase.
+Given the recent resurgence of COVID and its continued impact on in-person services, we’ve extended the most recent deadline to
+June 30, 2022.
+Learn more
+32-bit app support has been discontinued in
+Xcode 14
+Since June 6, 2022
+Starting with
+Xcode 14,
+the ability to build a single binary with both 32-bit and 64-bit code has been removed.
+Xcode 14
+will only build 64-bit apps.
+iOS 10,
+which was released in 2016, was the last version of iOS to run 32-bit apps. As of
+iOS 11,
+all 32-bit apps installed on device will not launch.
+Learn more about Xcode
+Xcode 13
+Since April 25, 2022
+iOS and iPadOS apps submitted to the
+App Store
+must be built with
+Xcode 13
+and the
+iOS 15
+SDK. And watchOS apps submitted to the
+App Store
+must be built with
+Xcode 13
+and the
+watchOS 8
+SDK.
+Learn more
+Bank account holder address required in
+App Store Connect
+Since October 22, 2021
+Bank account holder’s address is required if you have bank account information in
+App Store
+Connect. Account Holders, Admins, and Finance roles can now provide a valid address in the Business section.
+Learn more
+TLS 1.0
+and 1.1 deprecation
+Since September 30, 2021
+TLS 1.0
+and 1.1 has been deprecated on Apple platforms as of
+iOS 15,
+iPadOS 15,
+macOS 12,
+watchOS 8,
+and
+tvOS 15,
+and support will be removed in future releases. If your app has enabled
+App Transport Security
+(ATS) on all connections, no changes are required. If your app continues to use legacy
+TLS 1.0
+or 1.1, please make plans to transition to
+TLS 1.2
+or later. We recommend supporting
+TLS 1.3,
+as it’s faster and more secure.
+Learn more
+Game Center
+authentication certificate
+Since August 4, 2021
+A new certificate for server-based
+Game Center
+verification will be available via the publicKeyUrl. The previous certificate will no longer be available after this date. As a reminder, make sure your app always retrieves and uses the current publicKeyUrl value so it automatically uses the new certificate.
+Learn more
+AppTrackingTransparency
+Since April 26, 2021
+Starting with
+iOS 14.5,
+iPadOS 14.5,
+and
+tvOS 14.5,
+all apps must use the AppTrackingTransparency framework to request the user’s permission to track them or to access their device's advertising identifier. Unless you receive permission from the user to enable tracking, the device's advertising identifier value will be all zeros and you may not track them.
+Learn more
+APNs provider API
+Since March 31, 2021
+Push notifications must use the HTTP/2-based Apple Push Notification service (APNs) provider API. The API lets you take advantage of great features, such as authentication with a JSON Web Token, improved error messaging, and per-notification feedback. APNs will no longer support the legacy binary protocol after
+March 31, 2021.
+Learn more
+App privacy questions requirement
+Since December 8, 2020
+When you submit apps to the
+App Store,
+you’ll need to provide information about your app’s privacy practices, including the practices of third-party partners whose code you integrate into your app, in
+App Store Connect.
+Learn more
+App update submission requirement
+Since June 30, 2020
+App update submissions must fully comply with the following review guidelines:
+Apps that authenticate or set up user accounts must support
+Sign in with Apple
+if required by guideline 4.8 of the
+App Store
+Review Guidelines.
+Apps in the Kids category must be in full compliance with guideline 1.3 and guideline 5.1.4. of the
+App Store
+Review Guidelines.
+Apps using HTML 5 must be in full compliance with guideline 4.7 of the
+App Store
+Review Guidelines.
+Read the
+App Store
+Review Guidelines
